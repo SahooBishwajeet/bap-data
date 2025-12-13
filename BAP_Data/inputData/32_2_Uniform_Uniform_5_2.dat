@@ -1,0 +1,10 @@
+maxperiod=31;
+maxvessel=32;
+maxvessel1=32;
+SheetConnection sheet("32_2_Uniform_Uniform_5.xlsx");
+ArrivalTime from SheetRead(sheet,"'Arrival time'!B1:B32");
+L from SheetRead(sheet,"'L'!B1:B32");
+P from SheetRead(sheet,"'P'!B1:B32");
+B from SheetRead(sheet,"'B'!A1:A31");
+E from SheetRead(sheet,"'E'!A1:A31");
+lmax = 3.0;
